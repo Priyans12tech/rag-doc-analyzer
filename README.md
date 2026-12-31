@@ -1,7 +1,7 @@
 📄 Financial & Legal Document Analyzer (RAG)
 
 A Retrieval-Augmented Generation (RAG) web application that indexes multi-page PDF documents into a local vector store and delivers grounded, synthesized answers with exact page-number citations.
-🔗 Live Demo: [Add Your Streamlit App URL Here]
+🔗 Live Demo: [https://rag-doc-analyzer-7mhxxpubig8un7cvbsyklr.streamlit.app/]
 
 ✨ Key Features
 
